@@ -8,6 +8,7 @@
 kubectl get pods -n glueops-core-vault
 ```
 Expected output:
+
 <img width="560" alt="image" src="https://user-images.githubusercontent.com/6570292/231230655-d8dfc275-9afd-4a30-9c6c-625c6636ec68.png">
 
 - If they are in a non `Running` status such as: `Pending`, `Container Creating`, or `CrashbackLooping` you will need to diagnosis what is wrong before you can continue.
