@@ -1,10 +1,14 @@
 # Prerequisites
 
-## Before you do anything with Vault, ensure all the pods are at least `Running` if not, `Ready`.
+## Ensure Pods are Running
+
+- Before you do anything with Vault, ensure all the pods are at least `Running` if not, `Ready`.
 
 ```bash
 kubectl get pods -n glueops-core-vault
 ```
+
+- If they are in a non `Running` or non `Ready` status such as: `Pending`, `Container Creating`, or `CrashBackLooping` you will need to diagnosis what is wrong before you can continue.
 
 ## Establish a connection to the vault cluster
 
