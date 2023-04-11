@@ -25,7 +25,7 @@ Since we use a self-signed SSL certificate you must run `export VAULT_SKIP_VERIF
 
 # FAQ
 
-## Unsealing Vault after the first initialization
+## How do i unseal vault after a pod vault node crashes?
 
 For one or more reasons you need to unseal your vault pod(s). Just run this terraform module as if it was your first deployment and you will see something like this where it's going to **destroy** and **add** 3 resources. Don't be alarmed. This is expected:
 
