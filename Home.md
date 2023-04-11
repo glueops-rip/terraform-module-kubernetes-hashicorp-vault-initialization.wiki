@@ -19,8 +19,6 @@ Expected output:
 kubectl -n glueops-core-vault port-forward svc/vault-ui 8200:8200
 ```
 
-### Next Steps
+## Allow our tools to use the self-signed vault certificate
 
-- Now that you have a connection open to Vault, on the same machine open a new terminal and run `export VAULT_SKIP_VERIFY=true`
-  - We use a self-signed certificate for vault and this ignores the self-signed certificate errors.
-- You can now run your terraform commands to either initialize or unseal the cluster.
+Since we use a self-signed SSL certificate you must run `export VAULT_SKIP_VERIFY=true` otherwise you will get SSL errors.
